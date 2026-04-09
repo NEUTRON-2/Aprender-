@@ -1,0 +1,35 @@
+body{ 
+  background: black;
+  font-family: sans-serif;
+  
+}
+
+.card{
+  background: coral;
+  color: white;
+  width: 300px;
+  height: 100%;
+  text-align: center;
+  padding: 10px;
+  margin: auto;
+  border: 5px dashed lightpink;
+}
+
+h1{
+  font-size: 20px;
+  background: orange;
+  border-radius: 4px;
+}
+
+h2{
+  font-size: 15px;
+  font-weight: 300;
+}
+
+p{
+  
+  background: lightcoral;
+  font-size: 10px;
+  border-radius: 5px;
+  padding: 7px;
+}
